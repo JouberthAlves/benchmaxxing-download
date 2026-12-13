@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmaxxing: uma nota pro seu PC</title>
+<meta name="description" content="O Benchmaxxing junta CPU-Z, FurMark, CrystalDiskMark e HWiNFO numa bateria só, dá uma nota de 0 a 10.000 pro seu PC e mostra o antes e depois de cada upgrade. Para Windows.">
+<meta name="theme-color" content="#202020">
+<meta property="og:title" content="Benchmaxxing: uma nota pro seu PC">
+<meta property="og:description" content="Uma nota de 0 a 10.000 pro seu PC e a prova de cada upgrade. Para Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://jouberthalves.github.io/benchmaxxing-download/assets/ranking.webp">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="assets/fontes/barlow-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.remove('sem-js');</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="miolo">
+    <a class="logo" href="#conteudo" aria-label="Benchmaxxing, início"><img src="assets/logo-agua-dark.webp" alt="Benchmaxxing" width="159" height="30"></a>
+    <nav aria-label="Seções">
+      <a href="#recursos">Recursos</a>
+      <a href="#como">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="https://github.com/JouberthAlves/benchmaxxing-download/releases">Versões</a>
+    </nav>
+    <a class="btn btn-primario" href="#baixar">Baixar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section id="baixar" class="miolo abertura" aria-labelledby="titulo">
+    <div class="abertura-texto">
+      <p class="rotulo entra">Beta <span data-versao>0.15.0</span> · Windows</p>
+      <h1 id="titulo" class="entra d1">Uma nota pro seu PC.<br>E a prova de cada upgrade.</h1>
+      <p class="lead entra d2">O Benchmaxxing junta CPU-Z, FurMark, CrystalDiskMark e HWiNFO numa bateria só, dá uma nota de 0 a 10.000 e mostra o antes e depois de cada mudança na máquina.</p>
+      <div class="acoes entra d3">
+        <a class="btn btn-primario btn-grande btn-brilho" data-baixar href="https://github.com/JouberthAlves/benchmaxxing-download/releases/latest">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Baixar para Windows
+        </a>
+        <a class="btn btn-secundario btn-grande" data-novidades href="https://github.com/JouberthAlves/benchmaxxing-download/releases/latest">Ver as novidades</a>
+      </div>
+      <p class="miudo entra d4"><span data-tamanho>Zip de cerca de 160 MB</span> · Windows 10 ou 11, 64 bits · extraia e abra o Benchmaxxing.exe</p>
+    </div>
+    <div class="abertura-print">
+      <div class="janela">
+        <div class="janela-barra" aria-hidden="true"><span></span><span></span><span></span></div>
+        <img src="assets/ranking.webp" alt="Aba Ranking do Benchmaxxing: a pontuação em destaque, a posição no placar de builds e as barras de cada peça" width="1920" height="1200" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="numeros" aria-label="Em números">
+    <div class="miolo">
+      <div><p class="grande marca" data-contador="7482" aria-label="7.482">7.482</p><p class="legenda">pontos de exemplo, numa escala de 0 a 10.000</p></div>
+      <div><p class="grande">4</p><p class="legenda">programas numa bateria só (ou o Blender)</p></div>
+      <div><p class="grande">7</p><p class="legenda">temas, do Padrão ao Mangá</p></div>
+      <div><p class="grande">0</p><p class="legenda">contas pra criar: tudo fica no seu PC</p></div>
+    </div>
+  </section>
+
+  <section id="recursos" class="miolo secao" aria-labelledby="t-recursos">
+    <h2 id="t-recursos" class="revela">O que ele faz</h2>
+    <div class="cartoes">
+      <article class="cartao revela">
+        <img src="assets/nota.webp" alt="Aba Nota com a nota de cada peça" width="1920" height="1200" loading="lazy">
+        <div class="cartao-texto">
+          <h3>Nota por peça</h3>
+          <p>CPU, placa de vídeo, SSD, RAM e temperatura, cada uma comparada com a média pública do mesmo modelo.</p>
+          <div class="barras" aria-hidden="true">
+            <div><span style="width:74%;background:var(--cpu)"></span></div>
+            <div><span style="width:63%;background:var(--gpu)"></span></div>
+            <div><span style="width:85%;background:var(--ssd)"></span></div>
+          </div>
+        </div>
+      </article>
+      <article class="cartao revela">
+        <img src="assets/comparar.webp" alt="Aba Comparar com duas rodadas lado a lado" width="1920" height="1200" loading="lazy">
+        <div class="cartao-texto">
+          <h3>Antes × depois</h3>
+          <p>Trocou a pasta térmica, o driver ou a memória? Compare duas rodadas e veja o que mudou de verdade, além do ruído da medição.</p>
+        </div>
+      </article>
+      <article class="cartao revela">
+        <img src="assets/nova-rodada.webp" alt="Aba Nova rodada com os passos da bateria" width="1920" height="1200" loading="lazy">
+        <div class="cartao-texto">
+          <h3>Avisos e dicas</h3>
+          <p>O app aponta hotspot alto, condições diferentes e RAM em um pente só. Com a sua chave de API, a IA explica o que fazer primeiro.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="como" class="faixa" aria-labelledby="t-como">
+    <div class="miolo secao">
+      <h2 id="t-como" class="revela">Como funciona</h2>
+      <ol class="passos">
+        <li class="revela"><p class="num">01</p><h3>Baixe e abra</h3><p>Extraia o zip e abra o Benchmaxxing.exe. Ele detecta as peças do PC sozinho.</p></li>
+        <li class="revela"><p class="num">02</p><h3>Rode a bateria</h3><p>Siga os passos da Nova rodada com o HWiNFO gravando. Uns 20 minutos.</p></li>
+        <li class="revela"><p class="num">03</p><h3>Veja a nota</h3><p>A nota geral, a de cada peça e a posição no placar de builds.</p></li>
+        <li class="revela"><p class="num">04</p><h3>Mude e compare</h3><p>Fez um upgrade? Rode de novo e compare as duas rodadas.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="duvidas" class="miolo secao duvidas" aria-labelledby="t-duvidas">
+    <h2 id="t-duvidas">Dúvidas</h2>
+    <div>
+      <details>
+        <summary>O Windows avisou que o app é desconhecido. É seguro?</summary>
+        <p>É um beta ainda sem assinatura digital, por isso o SmartScreen avisa. Clique em "Mais informações" e depois em "Executar assim mesmo".</p>
+      </details>
+      <details>
+        <summary>Preciso instalar os benchmarks?</summary>
+        <p>Sim: CPU-Z, FurMark 2, CrystalDiskMark e HWiNFO, todos com versão gratuita. Na bateria Blender, o app baixa e roda o Blender Benchmark sozinho.</p>
+      </details>
+      <details>
+        <summary>Meus dados vão pra algum lugar?</summary>
+        <p>Não. O perfil, as rodadas e os arquivos ficam no seu PC. Só as dicas com IA, se você ligar, mandam um resumo da rodada (sem nomes de arquivo nem pastas) pro provedor que você escolher.</p>
+      </details>
+      <details>
+        <summary>As dicas com IA são pagas?</summary>
+        <p>São opcionais. Você usa a sua própria chave da Anthropic, da OpenAI ou do Google e paga direto a eles, poucos centavos de dólar por dica.</p>
+      </details>
+      <details>
+        <summary>Como atualizo pra uma versão nova?</summary>
+        <p>Baixe o zip novo e extraia por cima ou numa pasta nova. O perfil e as rodadas ficam guardados no Windows, fora da pasta do app.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <img src="assets/logo-agua-dark.webp" alt="Benchmaxxing" width="117" height="22" loading="lazy">
+    <span>Beta <span data-versao>0.15.0</span> · <a href="https://github.com/JouberthAlves/benchmaxxing-download/releases">todas as versões</a></span>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>

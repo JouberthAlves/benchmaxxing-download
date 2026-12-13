@@ -1,0 +1,147 @@
+/* Benchmaxxing, site de download. As cores são as do tema Padrão do app (src/styles/tokens.css). */
+@font-face { font-family: 'Barlow'; font-weight: 300; font-display: swap; src: url('assets/fontes/barlow-latin-300-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 400; font-display: swap; src: url('assets/fontes/barlow-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 500; font-display: swap; src: url('assets/fontes/barlow-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 600; font-display: swap; src: url('assets/fontes/barlow-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Semi Condensed'; font-weight: 600; font-display: swap; src: url('assets/fontes/barlow-semi-condensed-latin-600-normal.woff2') format('woff2'); }
+
+:root {
+  color-scheme: dark;
+  --bg: #202020;
+  --panel: #282828;
+  --chrome: #303030;
+  --line: #3a3a3a;
+  --line-controle: #797979;
+  --fg: #f2f2f2;
+  --muted: #a6a6a6;
+  --brand: #1fb8a8;
+  --brand-fg: #04201c;
+  --brand-hi: #3fd3c2;
+  --cpu: #f07a2a;
+  --gpu: #eb3b55;
+  --ssd: #e8b511;
+  --curva: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --largura: 1200px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--brand-hi); }
+a:hover { color: var(--fg); }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 2px; }
+
+.pular { position: absolute; left: -9999px; top: 8px; background: var(--brand); color: var(--brand-fg); padding: 10px 16px; border-radius: 4px; z-index: 10; }
+.pular:focus { left: 8px; }
+
+.miolo { max-width: var(--largura); margin: 0 auto; padding-inline: 24px; }
+
+/* Topo */
+.topo { border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; background: rgb(32 32 32 / 0.92); backdrop-filter: blur(8px); }
+.topo .miolo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding-block: 14px; }
+.topo .logo img { height: 30px; width: auto; }
+.topo nav { display: flex; flex-wrap: wrap; gap: 4px 24px; flex-grow: 1; font-size: 15px; }
+.topo nav a { color: var(--muted); text-decoration: none; padding: 10px 0; }
+.topo nav a:hover { color: var(--fg); }
+
+/* Botões */
+.btn { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 12px 20px; border-radius: 4px; font-weight: 600; text-decoration: none; transition: transform 0.2s var(--curva), background 0.2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primario { background: var(--brand); color: var(--brand-fg); }
+.btn-primario:hover { color: var(--brand-fg); background: var(--brand-hi); }
+.btn-secundario { color: var(--fg); border: 1px solid var(--line-controle); font-weight: 500; }
+.btn-grande { min-height: 56px; padding: 16px 28px; font-size: 18px; }
+.btn-brilho { position: relative; overflow: hidden; }
+.btn-brilho::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.28), transparent); transform: translateX(-100%); animation: varrer 2.8s 1.4s ease-in-out infinite; }
+
+/* Abertura */
+.abertura { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-block: 88px 72px; }
+.abertura-texto { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.rotulo { margin: 0; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 14px; color: var(--brand-hi); }
+h1 { margin: 0; font-weight: 300; font-size: clamp(40px, 6vw, 60px); line-height: 1.05; letter-spacing: -0.01em; }
+.lead { margin: 0; font-size: 19px; line-height: 1.55; color: var(--muted); max-width: 520px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.miudo { margin: 0; font-size: 14px; color: var(--muted); }
+.abertura-print { flex: 1 1 520px; min-width: 0; }
+.janela { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: 0 30px 80px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(31 184 168 / 0.25); animation: subir 0.9s 0.2s var(--curva) both, flutuar 7s 1.2s ease-in-out infinite; }
+.janela-barra { display: flex; gap: 6px; padding: 10px 12px; background: var(--chrome); }
+.janela-barra span { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+
+/* Números */
+.numeros { background: var(--panel); border-block: 1px solid var(--line); }
+.numeros .miolo { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; padding-block: 32px; }
+.numeros p { margin: 0; }
+.numeros .grande { font-weight: 300; font-size: 44px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.numeros .grande.marca { color: var(--brand-hi); }
+.numeros .legenda { margin-top: 4px; color: var(--muted); font-size: 15px; }
+
+/* Seções */
+.secao { padding-block: 96px; display: flex; flex-direction: column; gap: 40px; }
+.faixa { background: var(--panel); border-top: 1px solid var(--line); }
+h2 { margin: 0; font-weight: 300; font-size: 40px; line-height: 1.15; }
+h3 { margin: 0 0 8px; font-size: 20px; font-weight: 600; }
+
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.cartao { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; transition: transform 0.25s var(--curva), border-color 0.25s; }
+.cartao:hover { transform: translateY(-4px); border-color: var(--brand); }
+.cartao img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+.cartao-texto { padding: 20px 24px 24px; }
+.cartao p { margin: 0; color: var(--muted); }
+.barras { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
+.barras div { height: 6px; background: var(--line); border-radius: 3px; }
+.barras span { display: block; height: 6px; border-radius: 3px; transform-origin: left; transform: scaleX(0); transition: transform 1.4s var(--curva); }
+.visivel .barras span { transform: scaleX(1); }
+
+.passos { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.passos li { border-top: 2px solid var(--line); padding-top: 20px; }
+.passos li:first-child { border-top-color: var(--brand); }
+.passos .num { margin: 0; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; color: var(--brand-hi); font-weight: 600; letter-spacing: 0.06em; }
+.passos h3 { margin: 8px 0; }
+.passos p { margin: 0; color: var(--muted); }
+
+.duvidas { max-width: 800px; }
+details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+summary { cursor: pointer; font-size: 18px; font-weight: 500; min-height: 28px; list-style-position: outside; }
+details p { margin: 12px 0 0; color: var(--muted); line-height: 1.6; }
+
+.rodape { border-top: 1px solid var(--line); }
+.rodape .miolo { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding-block: 32px; color: var(--muted); font-size: 14px; }
+.rodape img { height: 22px; width: auto; }
+
+/* Movimento */
+@keyframes subir { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes flutuar { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-10px) rotate(-1deg); } }
+@keyframes varrer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.entra { animation: subir 0.7s var(--curva) both; }
+.d1 { animation-delay: 0.08s; } .d2 { animation-delay: 0.16s; } .d3 { animation-delay: 0.24s; } .d4 { animation-delay: 0.32s; }
+.revela { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--curva), transform 0.7s var(--curva); }
+.revela.visivel { opacity: 1; transform: none; }
+.sem-js .revela { opacity: 1; transform: none; }
+.sem-js .barras span { transform: scaleX(1); }
+
+@media (max-width: 640px) {
+  /* No celular o topo fica numa linha só: logo e "Baixar". As seções estão logo abaixo, rolando. */
+  .topo nav { display: none; }
+  .topo .miolo { justify-content: space-between; padding-block: 10px; }
+  .topo .logo img { height: 26px; }
+  .abertura { padding-block: 48px; gap: 40px; }
+  .secao { padding-block: 64px; }
+  h2 { font-size: 32px; }
+  .btn-grande { width: 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .revela { opacity: 1; transform: none; }
+  .barras span { transform: scaleX(1); }
+}
